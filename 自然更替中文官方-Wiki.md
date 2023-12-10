@@ -1,1 +1,1 @@
-Welcome to the Spontaneous-Replace wiki!
+欢迎来到自然更替官方中文 Wiki！
